@@ -20,3 +20,7 @@
 - **Language**: Python
 - **GUI**: Tkinter
 - **Web Scraping**: Selenium WebDriver, ChromeDriver
+
+## Stock price emailer
+
+`emailer/` holds a separate AWS Lambda function (formerly StockPriceEmailer) that emails daily prices for a list of tickers using Yahoo Finance and AWS SES. See `emailer/README.md` for setup.
