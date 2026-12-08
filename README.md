@@ -1,22 +1,53 @@
 # StockTickerInfo
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?logo=selenium&logoColor=white&style=for-the-badge)
+A desktop app that looks up a company name from its stock ticker.
 
-## About
+## Overview
 
-**StockTickerInfo** is a desktop utility that lets users look up a stock's full company name by entering its ticker symbol. Built with **Python**, it provides a **Tkinter** GUI for input and uses **Selenium WebDriver** to scrape the corresponding company name from the web, displaying the result back in the window without leaving the app.
+StockTickerInfo has a Tkinter window with a text field for a ticker symbol. It uses Selenium with Chrome to look up the company name on the web and shows it in the window.
 
 ## Features
 
-- Simple Tkinter GUI with a text field for ticker symbol input and a submit button
-- Selenium WebDriver automates a Chrome browser to scrape the company name for the entered ticker
-- Displays the resolved company name directly in the GUI after submission
-- Lightweight single-file application with no external API keys required
-- Headless-friendly Chrome automation via ChromeDriver
+- Tkinter GUI with a ticker field and a submit button
+- Selenium WebDriver scrapes the company name for the ticker
+- Result is displayed in the same window
+- Single-file app that needs no API keys
+- Optional `CHROMEDRIVERPATH` setting for the ChromeDriver location
 
-## Technology Stack
+## Tech Stack
 
-- **Language**: Python
-- **GUI**: Tkinter
-- **Web Scraping**: Selenium WebDriver, ChromeDriver
+- **Language:** Python
+- **Framework:** Tkinter
+- **Tools:** Selenium WebDriver, ChromeDriver
+
+## Architecture
+
+One script, `tickToStock.py`, holds the GUI and the scraping code.
+
+## Getting Started
+
+### Prerequisites
+
+- Python 3
+- Google Chrome and ChromeDriver
+- selenium and python-dotenv
+
+### Installation
+
+```sh
+git clone https://github.com/aprameyak/StockTickerInfo.git
+cd StockTickerInfo
+pip install selenium python-dotenv
+```
+
+### Usage
+
+Optionally set `CHROMEDRIVERPATH` in a `.env` file, then run:
+
+```sh
+python tickToStock.py
+```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
